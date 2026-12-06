@@ -1,0 +1,1 @@
+An interactive Financial Inclusion Dashboard built with Power BI, DAX, and Excel to analyze banking accessibility, bank account ownership, and financial inclusion rates through KPI tracking and data visualization.
